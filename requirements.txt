@@ -1,0 +1,4 @@
+pyobjc-framework-Vision
+pyobjc-framework-Quartz
+pyautogui
+pillow
